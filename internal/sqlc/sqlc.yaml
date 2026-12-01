@@ -1,0 +1,10 @@
+version: "2"
+sql:
+  - engine: "sqlite"
+    queries: "query.sql"
+    # caso tenha mais de um podemos passar o diretorio
+    schema: "001_create_table_users.sql"
+    gen:
+      go:
+        package: "store"
+        out: "."
